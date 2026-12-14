@@ -1,7 +1,7 @@
 {
   "mode": "team_champion_snapshot",
-  "games": 138841,
-  "questions": 8489,
+  "games": 139058,
+  "questions": 8520,
   "source": "https://huggingface.co/datasets/gptilt/lol-esports-matches",
   "upstream": "https://lol.fandom.com/wiki/Leaguepedia",
   "license": "CC BY-SA 3.0",
